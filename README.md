@@ -11,8 +11,6 @@
 
 - 👨‍💻 All of my projects are available at [https://infosecsingh.github.io/](https://infosecsingh.github.io/)
 
-- 📝 I regularly write articles on [https://www.toptecharticles.com/](https://www.toptecharticles.com/)
-
 - 💬 Ask me about **python, bash script and DevOps tools**
 
 - 📫 How to reach me **infosecsingh@gmail.com**
